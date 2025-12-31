@@ -17,5 +17,3 @@ This project is designed to showcase **intermediate to advanced SQL skills** com
 
 ---
 
-## Project Structure
-
